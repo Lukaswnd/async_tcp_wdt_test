@@ -1,0 +1,89 @@
+{
+    "build": {
+        "arduino": {
+            "partitions": "boards/partition16mb.csv"
+        },
+        "core": "esp32",
+        "f_cpu": "360000000L",
+        "f_flash": "80000000L",
+        "flash_mode": "qio",
+        "extra_flags": [
+            "-DARDUINO_RUNNING_CORE=0",
+            "-DARDUINO_EVENT_RUNNING_CORE=0",
+            "-DBOARD_HAS_PSRAM",
+            "-DARDUINO_ESP32P4_DEV",
+            "-DARDUINO_ESP32",
+
+            "-DARDUINO_ESP32P4",
+
+            "-DBOARD_FLASH_SIZE=16777216",
+            "-DBOARD_FLASH_SIZE_16MB",
+            "-DNO_BOARD_HAS_DISPLAY",
+            "-DNO_BOARD_HAS_CAMERA",
+            "-DNO_BOARD_HAS_TOUCH",
+            "-DBOARD_HAS_SD_CARD",
+            "-DBOARD_HAS_AUDIO_DRIVER",
+            "-DBOARD_HAS_RTC",
+            "-DBOARD_HAS_WIFI_SLAVE",
+            "-DBOARD_HAS_BUTTON",
+            "-DBOARD_HAS_USB",
+
+
+            "-DSD_CARD_MMC",
+            "-DSD_MMC_CLK_PIN=43",
+            "-DSD_MMC_CMD_PIN=44",
+            "-DSD_MMC_D0_PIN=39",
+            "-DSD_MMC_D1_PIN=40",
+            "-DSD_MMC_D2_PIN=41",
+            "-DSD_MMC_D3_PIN=42",
+
+            "-DAUDIO_DRIVER_ES8311",
+            "-DAUDIO_I2C_SCL_PIM=8",
+            "-DAUDIO_I2C_SDA_PIN=7",
+            "-DAUDIO_I2S_MCK_PIN=13",
+            "-DAUDIO_I2S_BCK_PIN=12",
+            "-DAUDIO_I2S_WS_PIN=10",
+            "-DAUDIO_I2S_DO_PIN=9",
+            "-DAUDIO_I2S_DI_PIN=11",
+
+            "-DRTC_RX8025T",
+            "-DRTC_SDA_PIN=7",
+            "-DRTC_SCL_PIN=8",
+
+            "-DWIFI_SLAVE_ESP32_C5",
+            "-DWIFI_SLAVE_INTERFACE_SDIO",
+
+            "-DBOARD_BUTTON_COUNT=1",
+            "-DBOARD_BUTTON_BOOT=35",
+            "-DBOARD_BUTTON_0_PIN=35",
+
+            "-DBOARD_HAS_USB_PORT_HIGH_SPEED",
+            "-DBOARD_HAS_USB_PORT_FULL_SPEED"
+        ],
+        "mcu": "esp32p4",
+        "chip_variant": "esp32p4_c5_es",
+        "variant": "esp32p4"
+    },
+    "connectivity": [
+        "wifi",
+        "bluetooth",
+        "openthread"
+    ],
+    "debug": {
+        "openocd_target": "esp32p4.cfg"
+    },
+    "frameworks": [
+        "arduino",
+        "espidf"
+    ],
+    "name": "HMI 7 ESP32 P4",
+    "upload": {
+        "flash_size": "16MB",
+        "maximum_ram_size": 512000,
+        "maximum_size": 16777216,
+        "require_upload_port": true,
+        "speed": 1500000
+    },
+    "url": "windeln.nrw",
+    "vendor": "Generic"
+}
