@@ -2,17 +2,7 @@
 
 #include <Arduino.h>
 #include "ESPAsyncWebServer.h"
-#include "LittleFS.h"
 #include "esp_partition.h"
-
-#include "WiFi.h"
-
-#if __has_include("WiFi_Credentials.h")
-#include "WiFi_Credentials.h"
-#else
-#define WIFI_SSID
-#define WIFI_PASS
-#endif
 
 
 #include <ETH.h>
@@ -34,87 +24,11 @@
 #endif
 
 
-#define LOG_EVERY 100000
-
-
 static AsyncWebServer server(80);
-
-const char* uploadPage =
-  "<!DOCTYPE html><html><head><meta charset='utf-8'>"
-  "<title>LittleFS Upload</title></head><body>"
-  "<h2>Datei zu LittleFS hochladen</h2>"
-  "<input type='file' id='file'>"
-  "<button onclick='upload()'>Upload</button>"
-  "<p id='status'></p>"
-  "<script>"
-  "async function upload(){"
-    "const f=document.getElementById('file').files[0];"
-    "const s=document.getElementById('status');"
-    "if(!f){s.textContent='Keine Datei gewaehlt';return;}"
-    "const fd=new FormData();"
-    "fd.append('file',f,f.name);"
-    "s.textContent='Upload laeuft...';"
-    "try{"
-      "const r=await fetch('/upload',{method:'POST',body:fd});"
-      "const t=await r.text();"
-      "s.textContent=r.ok?('OK: '+t):('Fehler '+r.status+': '+t);"
-    "}catch(e){s.textContent='Netzwerkfehler: '+e;}"
-  "}"
-  "</script>"
-  "</body></html>";
-
-// AsyncWebServer-Upload-Callback: wird in Chunks aufgerufen
-void handleUpload(AsyncWebServerRequest *request, const String &filename,
-                  size_t index, uint8_t *data, size_t len, bool final) {
-    std::string path = "/fs/";
-    const char *fn = filename.c_str();
-    if (*fn == '/') fn++;
-    path += fn;
-
-    std::ios::openmode mode = std::ios::binary;
-    if (index == 0) {
-        Serial.printf("Upload Start: %s\r\n", path.c_str());
-    } else {
-        mode |= std::ios::app;
-    }
-
-    std::ofstream file(path.c_str(), mode);
-    if (!file) {
-        Serial.printf("Failed to open %s\n", path.c_str());
-        request->send(500, "text/plain", "Filed to get file context");
-        return;
-    }
-
-    //file.seekp(index, std::ios::beg);                       // Offset = index
-    file.write(reinterpret_cast<const char *>(data), len);
-    file.close();
-
-    if ((index + len) / LOG_EVERY > index / LOG_EVERY) {
-        Serial.printf("Uploaded %u kB\r\n", (unsigned)(index + len)/1000);
-    }
-
-    if (final) {
-        Serial.printf("Upload fertig: %u Bytes\r\n", (unsigned)(index + len));
-    }
-}
 
 void setup()
 {
     Serial.begin(115200);
-
-    Serial.print("Connecting to ");
-    Serial.println(WIFI_SSID);
-    WiFi.mode(WIFI_MODE_STA);
-    WiFi.begin(WIFI_SSID, WIFI_PASS);
-    while (WiFi.status() != WL_CONNECTED) {
-        delay(500);
-        Serial.print(".");
-    }
-    Serial.println("");
-    Serial.println("WiFi connected.");
-    Serial.println("WiFi IP address: ");
-    Serial.println(WiFi.localIP());
-
 
     Serial.println("Connecting Ethernet");
     ETH.begin(ETH_PHY_TYPE, ETH_PHY_ADDR, ETH_PHY_MDC, ETH_PHY_MDIO, ETH_PHY_POWER, ETH_CLK_MODE);
@@ -125,21 +39,7 @@ void setup()
     Serial.println("Ethernet connected");
     delay(500);
     Serial.print("Ethernet IP address: ");
-    Serial.println(ETH.localIP());
-        
-
-    LittleFS.begin(true, "/fs", 10u, "storage");
-
-    server.on("/", HTTP_GET, [](AsyncWebServerRequest *request) {
-        request->send(200, "text/html", uploadPage);
-    });
-
-    server.on("/upload", HTTP_POST,
-        [](AsyncWebServerRequest *request) {
-            request->send(200, "text/plain", "Upload OK");
-        },
-        handleUpload
-    );
+    Serial.println(ETH);
 
     server.on("/partition", HTTP_GET, [](AsyncWebServerRequest *request) {
         const AsyncWebParameter *pLabel = request->getParam("label");
