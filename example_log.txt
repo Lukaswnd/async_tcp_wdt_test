@@ -1,0 +1,200 @@
+15:39:47.224 > ESP-ROM:esp32p4-eco2-20240710
+15:39:47.224 > Build:Jul 10 2024
+15:39:47.224 > rst:0x1 (POWERON),boot:0x30f (SPI_FAST_FLASH_BOOT)
+15:39:47.224 > SPI mode:DIO, clock div:1
+15:39:47.224 > load:0x4ff33ce0,len:0x121c
+15:39:47.224 > load:0x4ff29ed0,len:0xd28
+15:39:47.224 > load:0x4ff2cbd0,len:0x3538
+15:39:47.224 > entry 0x4ff29ed0
+15:39:47.347 > I (171) hex_psram: psram CS IO is dedicated
+15:39:47.350 > I (171) cpu_start: Multicore app
+15:39:47.356 > I (180) cpu_start: GPIO 38 and 37 are used as console UART I/O pins
+15:39:47.362 > I (181) cpu_start: Pro cpu start user code
+15:39:47.367 > I (181) cpu_start: cpu freq: 360000000 Hz
+15:39:47.373 > I (183) app_init: Application information:
+15:39:47.378 > I (186) app_init: Project name:     arduino-lib-builder
+15:39:47.378 > I (191) app_init: App version:      idf-master-96-g14a0af9-dirty
+15:39:47.384 > I (197) app_init: Compile time:     Apr 29 2026 06:56:41
+15:39:47.390 > I (202) app_init: ELF file SHA256:  b113c220c...
+15:39:47.395 > I (207) app_init: ESP-IDF:          v5.5.4-299-ge46782886f
+15:39:47.401 > I (212) efuse_init: Min chip rev:     v0.1
+15:39:47.406 > I (216) efuse_init: Max chip rev:     v1.99 
+15:39:47.406 > I (220) efuse_init: Chip rev:         v1.0
+15:39:47.412 > I (224) hex_psram: vendor id    : 0x0d (AP)
+15:39:47.417 > I (227) hex_psram: Latency      : 0x01 (Fixed)
+15:39:47.417 > I (231) hex_psram: DriveStr.    : 0x00 (25 Ohm)
+15:39:47.423 > I (236) hex_psram: dev id       : 0x03 (generation 4)
+15:39:47.428 > I (240) hex_psram: density      : 0x07 (256 Mbit)
+15:39:47.434 > I (245) hex_psram: good-die     : 0x06 (Pass)
+15:39:47.440 > I (249) hex_psram: SRF          : 0x02 (Slow Refresh)
+15:39:47.440 > I (254) hex_psram: BurstType    : 0x00 ( Wrap)
+15:39:47.445 > I (258) hex_psram: BurstLen     : 0x03 (2048 Byte)
+15:39:47.450 > I (262) hex_psram: BitMode      : 0x01 (X16 Mode)
+15:39:47.456 > I (267) hex_psram: Readlatency  : 0x04 (14 cycles@Fixed)
+15:39:47.463 > I (272) hex_psram: DriveStrength: 0x00 (1/1)
+15:39:47.463 > I (276) MSPI Timing: Enter psram timing tuning
+15:39:47.541 > I (365) esp_psram: Found 32MB PSRAM device
+15:39:47.544 > I (365) esp_psram: Speed: 200MHz
+15:39:47.863 > I (687) esp_psram: SPI SRAM memory test OK
+15:39:47.868 > I (687) heap_init: Initializing. RAM available for dynamic allocation:
+15:39:47.874 > I (687) heap_init: At 4FF16F50 len 00024070 (144 KiB): RETENT_RAM
+15:39:47.879 > I (692) heap_init: At 4FF3AFC0 len 00004BF0 (18 KiB): RAM
+15:39:47.885 > I (697) heap_init: At 4FF40000 len 00040000 (256 KiB): RAM
+15:39:47.890 > I (702) heap_init: At 50108080 len 00007F80 (31 KiB): RTCRAM
+15:39:47.896 > I (707) heap_init: At 30100088 len 00001F78 (7 KiB): SPM
+15:39:47.902 > I (713) spi_flash: detected chip: generic
+15:39:47.902 > I (716) spi_flash: flash io: qio
+15:39:47.907 > I (720) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+15:39:47.913 > I (725) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+15:39:47.918 > I (732) esp_core_dump_flash: Init core dump to flash
+15:39:47.924 > I (737) esp_core_dump_flash: Found partition 'coredump' @ 610000 65536 bytes
+15:39:47.936 > I (756) esp_core_dump_flash: Core dump data checksum is correct
+15:39:47.942 > I (756) esp_core_dump_flash: Found core dump 12772 bytes in flash @ 0x610000
+15:39:47.942 > I (757) main_task: Started on CPU0
+15:39:47.947 > I (763) main_task: Calling app_main()
+15:39:47.951 > I (763) esp_psram: Adding pool ofConnecting Ethernet
+15:39:48.006 > I (830) esp_eth.netif.netif_glue: 30:ed:a0:e0:d7:47
+15:39:48.012 > I (830) esp_eth.netif.netif_glue: ethernet attached to netif
+15:39:50.556 > Ethernet connected
+15:39:50.562 > Ethernet IP address: eth0: <UP,100M,FULL_DUPLEX,AUTO,ADDR:0x1> (DHCPC,GARP,IP_MOD) PRIO: 50
+15:39:50.567 >       ether 30:ED:A0:E0:D7:47
+15:39:50.573 >       inet 0.0.0.0 netmask 0.0.0.0 broadcast 255.255.255.255
+15:39:50.573 >       gateway 0.0.0.0 dns 192.168.1.105
+15:39:50.573 > 
+15:39:50.578 > D (3393) async_tcp: _async_service_task() 335: Async task waiting 2680967
+15:39:51.543 > I (4368) esp_netif_handlers: eth0 ip: 192.168.1.127, mask: 255.255.255.0, gw: 192.168.1.1
+15:39:51.823 > D (4648) async_tcp: _async_service_task() 337: Async task woke at 3935246
+15:39:51.829 > V (4648) async: Resetting wdt 2
+15:39:51.835 > D (4648) async_tcp: _async_service_task() 335: Async task waiting 3935378
+15:39:53.077 > D (5902) async_tcp: _async_service_task() 337: Async task woke at 5189246
+15:39:53.083 > V (5902) async: Resetting wdt 2
+15:39:53.089 > D (5902) async_tcp: _async_service_task() 335: Async task waiting 5189377
+15:39:54.331 > D (7156) async_tcp: _async_service_task() 337: Async task woke at 6443246
+15:39:54.337 > V (7156) async: Resetting wdt 2
+15:39:54.343 > D (7156) async_tcp: _async_service_task() 335: Async task waiting 6443377
+15:39:55.585 > D (8410) async_tcp: _async_service_task() 337: Async task woke at 7697246
+15:39:55.591 > V (8410) async: Resetting wdt 2
+15:39:55.597 > D (8410) async_tcp: _async_service_task() 335: Async task waiting 7697377
+15:39:56.357 > D (9181) async_tcp: _async_service_task() 337: Async task woke at 8468940
+15:39:56.362 > V (9181) async: Resetting wdt 2
+15:39:56.368 > V (9182) main: Got partition request at 8469592
+15:39:56.373 > V (9184) main: Time in partition callback until send 2163
+15:39:56.379 > V (9189) main: Time in partition callback for sending 4838
+15:39:56.384 > V (9194) main: Total Time in partition callback 7001
+15:39:56.390 > D (9210) async_tcp: _async_service_task() 335: Async task waiting 8497553
+15:39:56.396 > D (9216) async_tcp: _async_service_task() 337: Async task woke at 8503674
+15:39:56.397 > V (9216) async: Resetting wdt 2
+15:39:56.606 > D (9430) async_tcp: tcp_poll() 437: throttling
+15:39:56.728 > V (9552) chunk: time percent spent in chnks 0.492203 - average time in each chunk 347 - 6
+15:39:57.088 > V (9912) chunk: time percent spent in chnks 0.499616 - average time in each chunk 356 - 7
+15:39:57.106 > D (9930) async_tcp: tcp_poll() 437: throttling
+15:39:57.442 > V (10267) chunk: time percent spent in chnks 0.505977 - average time in each chunk 360 - 6
+15:39:57.606 > D (10430) async_tcp: tcp_poll() 437: throttling
+15:39:57.799 > V (10623) chunk: time percent spent in chnks 0.504913 - average time in each chunk 359 - 6
+15:39:58.106 > D (10930) async_tcp: tcp_poll() 437: throttling
+15:39:58.158 > V (10982) chunk: time percent spent in chnks 0.506039 - average time in each chunk 360 - 7
+15:39:58.520 > V (11345) chunk: time percent spent in chnks 0.502028 - average time in each chunk 359 - 7
+15:39:58.606 > D (11430) async_tcp: tcp_poll() 437: throttling
+15:39:58.871 > V (11695) chunk: time percent spent in chnks 0.507274 - average time in each chunk 361 - 6
+15:39:59.106 > D (11930) async_tcp: tcp_poll() 437: throttling
+15:39:59.229 > V (12054) chunk: time percent spent in chnks 0.504322 - average time in each chunk 359 - 7
+15:39:59.588 > V (12413) chunk: time percent spent in chnks 0.503629 - average time in each chunk 359 - 6
+15:39:59.606 > D (12430) async_tcp: tcp_poll() 437: throttling
+15:39:59.943 > V (12768) chunk: time percent spent in chnks 0.503523 - average time in each chunk 359 - 7
+15:40:00.106 > D (12930) async_tcp: tcp_poll() 437: throttling
+15:40:00.299 > V (13123) chunk: time percent spent in chnks 0.504885 - average time in each chunk 360 - 7
+15:40:00.606 > D (13430) async_tcp: tcp_poll() 437: throttling
+15:40:00.662 > V (13486) chunk: time percent spent in chnks 0.503093 - average time in each chunk 359 - 7
+15:40:01.023 > V (13848) chunk: time percent spent in chnks 0.501352 - average time in each chunk 358 - 7
+15:40:01.106 > D (13930) async_tcp: tcp_poll() 437: throttling
+15:40:01.385 > E (14210) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:
+15:40:01.396 > E (14210) task_wdt:  - IDLE0 (CPU 0)
+15:40:01.402 > E (14210) task_wdt: Tasks currently running:
+15:40:01.402 > E (14210) task_wdt: CPU 0: async_tcp
+15:40:01.407 > E (14210) task_wdt: CPU 1: IDLE1
+15:40:01.407 > E (14210) task_wdt: Aborting.
+15:40:01.412 > E (14210) task_wdt: Print CPU 0 (current core) registers
+15:40:01.455 > 
+15:40:01.455 > 
+15:40:01.455 > Core  0 register dump:
+15:40:01.460 > MEPC    : 0x4ff0cf58  RA      : 0x4ff0da3a  SP      : 0x4ff28790  GP      : 0x4ff0fe00  
+15:40:01.550 >   MEPC: 0x4ff0cf58: memcpy at /home/runner/work/ealb/ealb/original/esp-idf/components/newlib/src/port/riscv/memcpy.c:89
+15:40:01.550 >   RA: 0x4ff0da3a: esp_flash_read at /home/runner/work/ealb/ealb/original/esp-idf/components/spi_flash/esp_flash_api.c:996
+15:40:01.550 > TP      : 0x4ff28970  T0      : 0xffffffff  T1      : 0xffffffff  T2      : 0xffffffff  
+15:40:01.550 > S0/FP   : 0x00000b30  S1      : 0x00000000  A0      : 0x50108372  A1      : 0x5010961e  
+15:40:01.550 > A2      : 0x00000020  A3      : 0x50108ea2  A4      : 0x50108ea0  A5      : 0x50108aa0  
+15:40:01.550 > A6      : 0xffffffff  A7      : 0xffffffff  S2      : 0x00000b30  S3      : 0x50108ef0  
+15:40:01.550 > S4      : 0x50108372  S5      : 0x00e7a4c2  S6      : 0x00000b30  S7      : 0x50108372  
+15:40:01.550 > S8      : 0x00000b30  S9      : 0x400c9000  S10     : 0x400b2000  S11     : 0x00000000  
+15:40:01.550 > T3      : 0xffffffff  T4      : 0xffffffff  T5      : 0xffffffff  T6      : 0xffffffff  
+15:40:01.550 > MSTATUS : 0x00000004  MTVEC   : 0x00000002  MCAUSE  : 0x4ff17388  MTVAL   : 0x4ff10380  
+15:40:01.550 > MHARTID : 0x00000004  
+15:40:01.550 > 
+15:40:01.550 > Stack memory:
+15:40:01.550 > 4ff28790: 0x00000004 0x00000002 0x4ff17388 0x4ff10380 0x00000004 0x4ff17000 0x00000b38 0x00000b30
+15:40:01.550 > 4ff287b0: 0x4ff17000 0x4ff28808 0x00000b38 0x000002cd 0x50108372 0x00cdea20 0x00000000 0x00000b30
+15:40:01.555 > 4ff287d0: 0x4ff3bd04 0x0122a4c2 0x00000000 0x4000a9ac 0x00000001 0x40001b4c 0x4ff28808 0x0085a4c2
+15:40:01.602 >   0x4000a9ac: std::_Function_handler<unsigned int (unsigned char*, unsigned int, unsigned int), setup()::{lambda(AsyncWebServerRequest*)#1}::operator()(AsyncWebServerRequest*) const::{lambda(unsigned char*, unsigned int, unsigned int)#1}>::_M_invoke(std::_Any_data const&, unsigned char*&&, unsigned int&&, unsigned int&&) at src/main.cpp:124
+15:40:01.602 >      (inlined by) __invoke_impl<unsigned int, setup()::<lambda(AsyncWebServerRequest*)>::<lambda(uint8_t*, size_t, size_t)>&, unsigned char*, unsigned int, unsigned int> at C:/Users/lukas/.platformio/packages/toolchain-riscv32-esp/riscv32-esp-elf/include/c++/14.2.0/bits/invoke.h:61
+15:40:01.602 >      (inlined by) __invoke_r<unsigned int, setup()::<lambda(AsyncWebServerRequest*)>::<lambda(uint8_t*, size_t, size_t)>&, unsigned char*, unsigned int, unsigned int> at C:/Users/lukas/.platformio/packages/toolchain-riscv32-esp/riscv32-esp-elf/include/c++/14.2.0/bits/invoke.h:114
+15:40:01.602 >      (inlined by) _M_invoke at C:/Users/lukas/.platformio/packages/toolchain-riscv32-esp/riscv32-esp-elf/include/c++/14.2.0/bits/std_function.h:290
+15:40:01.602 >   0x40001b4c: _tcp_write_api(tcpip_api_call_data*) at .pio/libdeps/ESP32-P4-ETH/AsyncTCP/src/AsyncTCP.cpp:588
+15:40:01.768 > 4ff287f0: 0x4ff3b864 0x5010836c 0x00000b38 0xffffffff 0x00000004 0x4ff17000 0x00000b38 0x4ff3ba1c
+15:40:01.768 > 4ff28810: 0x000059c0 0x0000a63e 0x4ff3bc80 0x4000777e 0x00000004 0x50108372 0x00000b30 0x0122a4c2
+15:40:01.768 >   0x4000777e: AsyncChunkedResponse::_fillBuffer(unsigned char*, unsigned int) at .pio/libdeps/ESP32-P4-ETH/ESPAsyncWebServer/src/WebResponses.cpp:883
+15:40:01.768 > 4ff28830: 0x000059c0 0x0000a63e 0x4ff3bc80 0x40008dac 0x40005038 0x4000233c 0x4ff288c0 0x4ff0fe00
+15:40:01.768 >   0x40008dac: AsyncAbstractResponse::write_send_buffs(AsyncWebServerRequest*, unsigned int, unsigned long) at .pio/libdeps/ESP32-P4-ETH/ESPAsyncWebServer/src/WebResponses.cpp:454
+15:40:01.768 >   0x40005038: std::_Function_handler<void (void*, AsyncClient*, unsigned int, unsigned long), AsyncWebServerRequest::AsyncWebServerRequest(AsyncWebServer*, AsyncClient*)::{lambda(void*, AsyncClient*, unsigned int, unsigned long)#1}>::_M_invoke(std::_Any_data const&, void*&&, AsyncClient*&&, unsigned int&&, unsigned long&&) at .pio/libdeps/ESP32-P4-ETH/ESPAsyncWebServer/src/WebRequest.cpp:60
+15:40:01.768 >      (inlined by) __invoke_impl<void, AsyncWebServerRequest::AsyncWebServerRequest(AsyncWebServer*, AsyncClient*)::<lambda(void*, AsyncClient*, size_t, uint32_t)>&, void*, AsyncClient*, unsigned int, long unsigned int> at C:/Users/lukas/.platformio/packages/toolchain-riscv32-esp/riscv32-esp-elf/include/c++/14.2.0/bits/invoke.h:61
+15:40:01.768 >      (inlined by) __invoke_r<void, AsyncWebServerRequest::AsyncWebServerRequest(AsyncWebServer*, AsyncClient*)::<lambda(void*, AsyncClient*, size_t, uint32_t)>&, void*, AsyncClient*, unsigned int, long unsigned int> at C:/Users/lukas/.platformio/packages/toolchain-riscv32-esp/riscv32-esp-elf/include/c++/14.2.0/bits/invoke.h:111
+15:40:01.768 >      (inlined by) _M_invoke at C:/Users/lukas/.platformio/packages/toolchain-riscv32-esp/riscv32-esp-elf/include/c++/14.2.0/bits/std_function.h:290
+15:40:01.768 >   0x4000233c: AsyncClient::_sent(tcp_pcb*, unsigned short) at .pio/libdeps/ESP32-P4-ETH/AsyncTCP/src/AsyncTCP.cpp:1056
+15:40:01.768 > 4ff28850: 0x4ff28970 0x73757463 0xe8400000 0x74736520 0x4ff084e2 0x40002e04 0x4ff288e0 0x5c76fef1
+15:40:01.768 >   0x4ff084e2: vPortExitCriticalMultiCore at /home/runner/work/ealb/ealb/original/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:569
+15:40:01.768 >   0x40002e04: _async_service_task(void*) at .pio/libdeps/ESP32-P4-ETH/AsyncTCP/src/AsyncTCP.cpp:340
+15:40:01.768 > 4ff28870: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0x4ff13000 0x40090000 0x00000004
+15:40:01.923 > 4ff28890: 0x4ff3c964 0x00000b38 0x4ff3ba1c 0x40005014 0x00000000 0x00000000 0x4ff3b864 0x0000136a
+15:40:01.923 >   0x40005014: AsyncWebServerRequest::_onAck(unsigned int, unsigned long) at .pio/libdeps/ESP32-P4-ETH/ESPAsyncWebServer/src/WebRequest.cpp:258
+15:40:01.923 >      (inlined by) AsyncWebServerRequest::_onAck(unsigned int, unsigned long) at .pio/libdeps/ESP32-P4-ETH/ESPAsyncWebServer/src/WebRequest.cpp:249
+15:40:01.923 > 4ff288b0: 0x40090000 0x00000b38 0x4ff3b864 0x4000233c 0x4ff3ba1c 0x4ff3b864 0x00000b38 0x0000136a
+15:40:01.923 >   0x4000233c: AsyncClient::_sent(tcp_pcb*, unsigned short) at .pio/libdeps/ESP32-P4-ETH/AsyncTCP/src/AsyncTCP.cpp:1056
+15:40:01.923 > 4ff288d0: 0x00000000 0x40090000 0x4ff3c964 0x40002c74 0x4ff3c964 0x40090000 0x4ff12bb8 0x40002e04
+15:40:01.923 >   0x40002c74: AsyncTCP_detail::handle_async_event(lwip_tcp_event_packet_t*) at .pio/libdeps/ESP32-P4-ETH/AsyncTCP/src/AsyncTCP.cpp:300
+15:40:01.923 >   0x40002e04: _async_service_task(void*) at .pio/libdeps/ESP32-P4-ETH/AsyncTCP/src/AsyncTCP.cpp:340
+15:40:01.923 > 4ff288f0: 0x0081c17a 0x00000000 0x40002cc2 0x00000000 0x00000000 0x00000000 0x00000000 0x00002400
+15:40:01.923 >   0x40002cc2: _async_service_task(void*) at .pio/libdeps/ESP32-P4-ETH/AsyncTCP/src/AsyncTCP.cpp:320
+15:40:01.923 > 4ff28910: 0x00000000 0x00000000 0x00000000 0x00000001 0x00000000 0x00000000 0x00000000 0x00000000
+15:40:01.923 > 4ff28930: 0x00000000 0x00000000 0x00000000 0x4008064a 0x00000000 0x00000000 0x00000000 0x00000000
+15:40:01.923 >   0x4008064a: vPortTaskWrapper at /home/runner/work/ealb/ealb/original/esp-idf/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:258
+15:40:01.923 > 4ff28950: 0x00000000 0x00000000 0x00000000 0x00000000 0x00000000 0xa5a5a5a5 0xa5a5a5a5 0xa5a5a5a5
+15:40:01.923 > 4ff28970: 0x00000001 0x4ff24994 0x4ff24994 0x00000000 0x00000000 0x00000000 0xa5a5a5a5 0xa5a5a5a5
+15:40:01.923 > 4ff28990: 0xa5a5a5a5 0xbaad5678 0x86ecd15e 0x7fdc8b43 0x558e501e 0xa44d6dd4 0xbca80060 0xebae4dfd
+15:40:01.923 > 4ff289b0: 0x4bcf7528 0xe67151ab 0x64da19c1 0x0c041e82 0x38dcdfcc 0x69dd6407 0x77f97f07 0xf72b97fd
+15:40:01.923 > 4ff289d0: 0xcaacd67f 0x348c803d 0x5cd7ad3c 0xbdb31a97 0x88a226aa 0xa4326726 0x2d512ec6 0xfc06582e
+15:40:01.923 > 4ff289f0: 0x45cd2451 0x0118254c 0x9c309d98 0x3b788c92 0x574b161c 0xf10c183f 0xcfb70acc 0x2d764cca
+15:40:01.923 > 4ff28a10: 0x01d88577 0x71cde205 0xa9d97996 0x49564284 0xefd9bfc2 0xabfc30de 0x0404593e 0xe536a7f1
+15:40:01.923 > 4ff28a30: 0x4f9239b5 0x47b2d9a5 0x4a77a78d 0x6e05facc 0x910f3aa1 0x310038f8 0xe03dcb50 0x0cc22aa9
+15:40:01.923 > 4ff28a50: 0xfa26feb6 0x0d8d989f 0x65a1322b 0x9cc30581 0xf7e29cdb 0x51ccbde8 0xb7a7a80d 0xa27be5b2
+15:40:01.923 > 4ff28a70: 0xdc0706b7 0x6c766e7b 0x626d3ab2 0x8df6bd96 0x3dfef82e 0x8bf34308 0x954f0bb7 0xb7330152
+15:40:01.923 > 4ff28a90: 0x47fd7afc 0x995ecc78 0xdb94f6e7 0x721ece46 0x29f00084 0xec0e81c7 0xfe5c2ce9 0x4bffa572
+15:40:01.923 > 4ff28ab0: 0x04549c73 0x5d191d60 0x95051d21 0x3a84d072 0x2bdf357c 0x62fffef5 0x9e35c651 0x2c90fb93
+15:40:01.923 > 4ff28ad0: 0x982a20f5 0xe6de61b5 0xe95161ad 0xeab0a382 0x9d67156a 0x124100ec 0x185fa298 0xd56049bc
+15:40:01.923 > 4ff28af0: 0x2cb898d1 0x609e5052 0x0de79151 0xd1b9ec5c 0x51443087 0x62092ae9 0x826c0392 0x065b4029
+15:40:01.923 > 4ff28b10: 0x0ba3b202 0x2488a9b6 0x394fc425 0xe949aa81 0x93e9ee8d 0xf2f17960 0x486ef759 0x3d7f8bee
+15:40:01.923 > 4ff28b30: 0x768bf1f4 0xfe7761f6 0xf6ad73d6 0x43e9d9de 0x04bcf480 0x3cb20c82 0x0005d86a 0xaddc8893
+15:40:01.923 > 4ff28b50: 0x3eb00335 0x0d8ca0e9 0x220793d1 0x515a4133 0x7f8aa826 0x476bfde4 0xab518912 0x9736a2b2
+15:40:01.923 > 4ff28b70: 0xa71d740c 0xaea2ac58 0xcc9cdac9 0xad35e548 0x97d9f13b 0xb7f9bba5 0x22ce500a 0xdc47af35
+15:40:01.923 > 
+15:40:01.923 > 
+15:40:01.923 > 
+15:40:01.923 > ELF file SHA256: b113c220c
+15:40:01.923 > 
+15:40:01.923 > I (2692) esp_core_dump_flash: Save core dump to flash...
+15:40:01.923 > I (2697) esp_core_dump_common: Backing up stack @ 0x4ff14020 and use core dump stack @ 0x4ff15e40
+15:40:01.923 > I (2706) esp_core_dump_flash: Erase flash 12288 bytes @ 0x610000
+15:40:02.040 > I (2934) esp_core_dump_flash: Write end offset 0x2c24, check sum length 4
+15:40:02.051 > I (2935) esp_core_dump_common: Core dump used 1144 bytes on stack. 740 bytes left free.
+15:40:02.057 > I (2937) esp_core_dump_common: Restoring stack @ 0x4ff14020
+15:40:02.065 > I (2943) esp_core_dump_flash: Core dump has been saved to flash.
+15:40:02.065 > Rebooting...
+15:40:02.073 > ESP-ROM:esp32p4-eco2-20240710

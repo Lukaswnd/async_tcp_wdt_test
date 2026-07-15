@@ -34,6 +34,7 @@ int32_t chunk_counter;
 void logChunkTime(int64_t chunk_start_us, bool last){
     int64_t chunk_end_us = esp_timer_get_time();
     int64_t chunk_diff = chunk_end_us - chunk_start_us;
+    // including this log, which is excecuted every chunk, the 'weight' / excecution time of each chunk increases by factor 5
     //ESP_LOGV("chunk", "Chunk %5lu took %llu us", chunk_counter, chunk_diff);
     chunk_time_sum += chunk_diff;
     ++chunk_counter;
